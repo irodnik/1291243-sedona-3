@@ -127,7 +127,21 @@
         <section class="booking" data-test="search">
           <h2 class="booking-title">Заинтересовались?</h2>
           <p class="booking-description">Укажите предполагаемые даты поездки, и мы покажем вам лучшие предложения гостиниц в Седоне</p>
-          <button class="button-search" type="button">Поиск гостиницы в Седоне</button>
+          <button class="button-search" type="button" popovertarget="lead-form">Поиск гостиницы в Седоне</button>
+          <div id="lead-form" popover class="modal">
+            <form action="/submit" method="post" class="searching-hotels-form">
+              <p class="field-group search-arrival-date">
+                <label class="form-label" for="arrival-date">Дата Заезда:</label>
+                <input type="text" id="arrival-date" name="arrival-date" placeholder="27 апреля 2020">
+              </p>
+              <p class="field-group search-departure-date">
+                <label class="form-label" for="departure-date">Дата Заезда:</label>
+                <input type="text" id="departure-date" name="departure-date" placeholder="1 сентября 2021">
+              </p>
+              <button type="submit">Отправить</button>
+            </form>
+            <button type="button" popovertarget="lead-form" popovertargetaction="hide" aria-label="Закрыть">×</button>
+          </div>
         </section>
 
         <section class="subscription-main" data-test="subscribe">
